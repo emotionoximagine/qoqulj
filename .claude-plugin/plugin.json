@@ -1,0 +1,14 @@
+{
+  "name": "maia-skill",
+  "version": "2.1.0",
+  "description": "Tododeia — Multi-agent investment analysis system for market research, portfolio recommendations, and interactive reporting across crypto, stocks, forex, and commodities.",
+  "author": {
+    "name": "soyenriquerocha",
+    "url": "https://github.com/soyenriquerocha"
+  },
+  "homepage": "https://github.com/soyenriquerocha/maia-skill#readme",
+  "repository": "https://github.com/soyenriquerocha/maia-skill",
+  "license": "MIT",
+  "keywords": ["investment", "analysis", "trading", "market-research", "finance", "crypto", "stocks", "forex", "commodities", "tododeia"],
+  "skills": "./.claude/skills/"
+}
